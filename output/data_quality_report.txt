@@ -1,0 +1,10 @@
+DATA QUALITY REPORT
+======================================================================
+Date: 2026-11-28
+
+STUDENT DATA
+{'rows_before': 18, 'exact_duplicates_removed': 1, 'duplicate_ids_removed': 1, 'conflicting_ids': [102], 'missing_before': {'student_id': 0, 'name': 0, 'department': 1, 'gender': 0, 'maths': 1, 'science': 0, 'english': 1, 'attendance_pct': 0, 'city': 1}, 'invalid_values_flagged': 1, 'numeric_values_filled': 3, 'numeric_strategy': 'mean', 'text_values_filled': 2, 'text_strategy': 'Unknown', 'rows_after': 16}
+
+SALES DATA
+{'rows_before': 18, 'exact_duplicates_removed': 1, 'duplicate_ids_removed': 1, 'conflicting_ids': [5002], 'missing_before': {'order_id': 0, 'product': 0, 'category': 0, 'region': 1, 'quantity': 0, 'unit_price': 1, 'order_date': 0}, 'invalid_values_flagged': 1, 'numeric_values_filled': 2, 'numeric_strategy': 'mean', 'text_values_filled': 1, 'text_strategy': 'Unknown', 'rows_after': 16}
+======================================================================

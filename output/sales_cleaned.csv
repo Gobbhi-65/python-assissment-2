@@ -1,0 +1,17 @@
+,order_id,product,category,region,quantity,unit_price,order_date,revenue,month
+0,5001,Laptop,Electronics,North,3.0,45000.0,2026-03-14,135000.0,2026-03
+1,5002,Desk,Furniture,South,2.0,12000.0,2026-03-18,24000.0,2026-03
+2,5003,Notebook,Stationery,East,20.0,80.0,2026-04-02,1600.0,2026-04
+3,5004,Phone,Electronics,West,4.0,30000.0,2026-04-10,120000.0,2026-04
+4,5005,Chair,Furniture,North,5.0,6500.0,2026-05-01,32500.0,2026-05
+5,5006,Printer,Electronics,South,2.0,18000.0,2026-05-12,36000.0,2026-05
+6,5007,Pen,Stationery,East,50.0,20.0,2026-05-15,1000.0,2026-05
+7,5008,Monitor,Electronics,West,3.0,15000.0,2026-06-04,45000.0,2026-06
+8,5009,Table,Furniture,North,2.0,14000.0,2026-06-09,28000.0,2026-06
+9,5010,Stapler,Stationery,South,10.0,250.0,2026-06-21,2500.0,2026-06
+10,5011,Laptop,Electronics,East,2.0,45000.0,2026-07-05,90000.0,2026-07
+11,5012,Desk,Furniture,West,1.0,12000.0,2026-07-18,12000.0,2026-07
+12,5013,Phone,Electronics,North,2.0,30000.0,2026-08-03,60000.0,2026-08
+13,5014,Notebook,Stationery,South,30.0,80.0,2026-08-14,2400.0,2026-08
+14,5015,Chair,Furniture,East,4.0,6500.0,2026-08-28,26000.0,2026-08
+17,5016,Mouse,Electronics,Unknown,9.333333333333334,15628.666666666666,2026-09-01,145867.55555555556,2026-09

@@ -1,0 +1,17 @@
+,student_id,name,department,gender,maths,science,english,attendance_pct,city,total,average,result,rank,percentage,grade
+0,101,Asha Rao,Cse,F,92.0,88.0,97.0,95.0,Pune,277.0,92.33333333333333,Pass,1,92.33,A+
+1,102,Ravi Kumar,Ece,M,67.0,72.0,74.2,81.5,Delhi,213.2,71.06666666666666,Pass,10,71.07,B
+2,103,Meena Iyer,Cse,F,45.0,52.0,58.0,60.0,Chennai,155.0,51.666666666666664,Pass,14,51.67,D
+3,104,Sameer Khan,Mech,M,70.57142857142857,70.0,74.0,74.0,Delhi,214.57142857142856,71.52380952380952,Pass,9,71.52,B
+4,105,Priya Shah,Ece,F,84.0,79.0,83.0,90.0,Mumbai,246.0,82.0,Pass,5,82.0,A
+5,106,Arjun Patel,Mech,M,72.0,68.0,65.0,78.0,Ahmedabad,205.0,68.33333333333333,Pass,12,68.33,C
+6,107,Kiran Das,Cse,M,89.0,86.0,89.0,88.0,Kolkata,264.0,88.0,Pass,3,88.0,A
+7,108,Anita Bose,Ece,F,76.0,81.0,78.0,92.0,Kolkata,235.0,78.33333333333333,Pass,7,78.33,B
+8,109,Rohit Jain,Mech,M,33.0,64.0,55.0,71.0,Jaipur,152.0,50.666666666666664,Fail,15,50.67,D
+9,110,Neha Singh,Cse,F,85.0,86.0,86.0,79.5,Lucknow,257.0,85.66666666666667,Pass,4,85.67,A
+10,111,Vikram Roy,Ece,M,59.0,62.0,57.0,83.0,Pune,178.0,59.333333333333336,Pass,13,59.33,D
+11,112,Divya Nair,Mech,F,91.0,88.0,90.0,96.0,Kochi,269.0,89.66666666666667,Pass,2,89.67,A
+12,113,Manish Gupta,Cse,M,68.0,73.0,70.0,77.0,Delhi,211.0,70.33333333333333,Pass,11,70.33,B
+13,114,Sana Ali,Ece,F,48.0,41.0,45.0,69.0,Hyderabad,134.0,44.666666666666664,Pass,16,44.67,E
+14,115,Aditya Verma,Mech,M,79.0,76.0,82.0,87.0,Bengaluru,237.0,79.0,Pass,6,79.0,B
+17,116,Ria Sen,Unknown,F,70.57142857142857,77.0,84.0,91.0,Unknown,231.57142857142856,77.19047619047619,Pass,8,77.19,B

@@ -1,0 +1,53 @@
+STUDENT PERFORMANCE REPORT
+======================================================================
+Date: 2026-11-28
+Total students analysed: 16
+Overall average: 72.49%
+Pass / Fail: 15 / 1
+
+DEPARTMENT SUMMARY
+            students  avg_total  min_total  max_total
+department                                           
+Cse                5     232.80     155.00     277.00
+Ece                5     201.24     134.00     246.00
+Mech               5     215.51     152.00     269.00
+Unknown            1     231.57     231.57     231.57
+
+TOP 5 STUDENTS
+          name department  percentage grade
+0     Asha Rao        Cse       92.33    A+
+11  Divya Nair       Mech       89.67     A
+6    Kiran Das        Cse       88.00     A
+9   Neha Singh        Cse       85.67     A
+4   Priya Shah        Ece       82.00     A
+
+BOTTOM 5 STUDENTS
+           name department  percentage grade
+13     Sana Ali        Ece       44.67     E
+8    Rohit Jain       Mech       50.67     D
+2    Meena Iyer        Cse       51.67     D
+10   Vikram Roy        Ece       59.33     D
+5   Arjun Patel       Mech       68.33     C
+
+GRADE DISTRIBUTION
+       count  percent
+grade                
+F          0     0.00
+E          1     6.25
+D          3    18.75
+C          1     6.25
+B          6    37.50
+A          4    25.00
+A+         1     6.25
+
+ATTENDANCE CONCERNS (<75%)
+           name  attendance_pct       city
+2    Meena Iyer            60.0    Chennai
+3   Sameer Khan            74.0      Delhi
+8    Rohit Jain            71.0     Jaipur
+13     Sana Ali            69.0  Hyderabad
+
+INSIGHTS
+* Cse has the highest average percentage (77.60%).
+* 6.25% of students failed at least one subject.
+======================================================================

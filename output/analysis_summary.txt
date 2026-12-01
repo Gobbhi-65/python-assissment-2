@@ -1,0 +1,20 @@
+COLLECTIONS
+{'subjects': ('maths', 'science', 'english'), 'grade_boundaries': (35, 50, 60, 70, 80, 90), 'unique_departments': {'Mech', 'Unknown', 'Cse', 'Ece'}, 'unique_cities': {'Mumbai', 'Delhi', 'Kolkata', 'Chennai', 'Pune', 'Jaipur', 'Hyderabad', 'Ahmedabad', 'Unknown', 'Bengaluru', 'Kochi', 'Lucknow'}, 'department_counts': {'Cse': 5, 'Ece': 5, 'Mech': 5, 'Unknown': 1}, 'cse_and_attendance_above_75': {113, 107, 101, 110}, 'cse_or_attendance_above_75': {101, 102, 103, 105, 106, 107, 108, 110, 111, 112, 113, 115, 116}, 'cse_only_or_attendance_only': {102, 103, 105, 106, 108, 111, 112, 115, 116}, 'top_student_by_total': 'Asha Rao'}
+
+NUMPY STATISTICS
+{'shape': (16, 3), 'dtype': 'float64', 'ndim': 2, 'size': 48, 'mean': {'maths': np.float64(70.57), 'science': np.float64(72.69), 'english': np.float64(74.2)}, 'median': {'maths': np.float64(71.29), 'science': np.float64(74.5), 'english': np.float64(76.1)}, 'std': {'maths': np.float64(16.65), 'science': np.float64(12.78), 'english': np.float64(14.27)}, 'variance': {'maths': np.float64(277.21), 'science': np.float64(163.34), 'english': np.float64(203.65)}, 'min': {'maths': np.float64(33.0), 'science': np.float64(41.0), 'english': np.float64(45.0)}, 'max': {'maths': np.float64(92.0), 'science': np.float64(88.0), 'english': np.float64(97.0)}, 'percentiles': [64.75, 74.1, 84.25], 'subject_averages': {'maths': np.float64(70.57), 'science': np.float64(72.69), 'english': np.float64(74.2)}, 'failing_scores': [33.0], 'normalised_range': [0.0, 1.0], 'curved_max': 100.0}
+
+FILTER: maths > 80
+ student_id       name department gender  maths  science  english  attendance_pct    city  total   average result  rank  percentage grade
+        101   Asha Rao        Cse      F   92.0     88.0     97.0            95.0    Pune  277.0 92.333333   Pass     1       92.33    A+
+        105 Priya Shah        Ece      F   84.0     79.0     83.0            90.0  Mumbai  246.0 82.000000   Pass     5       82.00     A
+        107  Kiran Das        Cse      M   89.0     86.0     89.0            88.0 Kolkata  264.0 88.000000   Pass     3       88.00     A
+        110 Neha Singh        Cse      F   85.0     86.0     86.0            79.5 Lucknow  257.0 85.666667   Pass     4       85.67     A
+        112 Divya Nair       Mech      F   91.0     88.0     90.0            96.0   Kochi  269.0 89.666667   Pass     2       89.67     A
+
+FILTER: CSE and attendance >= 75
+ student_id         name department gender  maths  science  english  attendance_pct    city  total   average result  rank  percentage grade
+        101     Asha Rao        Cse      F   92.0     88.0     97.0            95.0    Pune  277.0 92.333333   Pass     1       92.33    A+
+        107    Kiran Das        Cse      M   89.0     86.0     89.0            88.0 Kolkata  264.0 88.000000   Pass     3       88.00     A
+        110   Neha Singh        Cse      F   85.0     86.0     86.0            79.5 Lucknow  257.0 85.666667   Pass     4       85.67     A
+        113 Manish Gupta        Cse      M   68.0     73.0     70.0            77.0   Delhi  211.0 70.333333   Pass    11       70.33     B
